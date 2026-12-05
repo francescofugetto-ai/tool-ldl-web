@@ -249,6 +249,7 @@ document.addEventListener("input",function(ev){
     table.rx td[data-col=""]::before { display:none; }
   }
   @media print { .bar { position:static; } }
+  .fu { display:block; margin-top:4px; font-size:12px; color:var(--text-muted); }
 </style>
 <style data-iphone="font">
 /* IBM Plex, Copyright 2017-2019 IBM Corp.: SIL Open Font License 1.1, https://openfontlicense.org */
@@ -385,7 +386,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card" id="passo"><div class="g-riga">—</div></div>
 
 <!-- ═══ PASSO 5 ═══ -->
-<div class="stage"><span class="stage-n">5</span><span class="stage-t">La scala della fonte, gradino per gradino</span><span class="stage-w">dosi e rene come li dà la fonte</span></div>
+<div class="stage"><span class="stage-n">5</span><span class="stage-t">La scala della fonte, gradino per gradino</span><span class="stage-w">la scala dalla fonte, dosi e rene dalle schede tecniche</span></div>
 <div class="card">
   <div class="tw">
   <table class="rx" id="scala">
@@ -396,32 +397,32 @@ html.js.motore-ko #nomotore{display:block}
         <td data-col="Quando">tutti i pazienti con CCS</td>
         <td data-col="Classe"><span class="cor c1">I</span> <span class="cor c1">A</span> <span class="pg">p. 3467</span></td>
         <td data-col="Riduzione media">−45–50% dal basale, in media, con variabilità fra paziente e paziente <span class="pg">p. 3467</span></td>
-        <td data-col="Dose">alta intensità = atorvastatina ≥40 mg/die o rosuvastatina ≥20 mg/die <span class="pg">p. 3467</span> · dose massima: <span class="dv">DA VERIFICARE</span> · non in gravidanza, se è programmata, né in allattamento <span class="pg">p. 3467</span></td>
-        <td data-col="Rene">atorvastatina, rosuvastatina — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Dose">alta intensità = atorvastatina ≥40 mg/die o rosuvastatina ≥20 mg/die <span class="pg">p. 3467</span> · dose massima: atorvastatina 80 mg/die, rosuvastatina 40 mg/die <span class="pg">schede tecniche, 4.2</span> · non in gravidanza, se è programmata, né in allattamento <span class="pg">p. 3467</span></td>
+        <td data-col="Rene">atorvastatina: nessun aggiustamento · rosuvastatina: ClCr &lt; 60 mL/min inizio 5 mg e 40 mg controindicata; ClCr &lt; 30 controindicata a ogni dose <span class="pg">schede tecniche, 4.2 e 4.3</span></td>
       </tr>
       <tr id="rEze">
         <td class="nome" data-col="Gradino">2 · + ezetimibe <span class="st" id="sEze"></span></td>
         <td data-col="Quando">obiettivo mancato alla dose massima tollerata di statina</td>
         <td data-col="Classe"><span class="cor c1">I</span> <span class="cor c1">B</span> <span class="pg">p. 3467</span></td>
         <td data-col="Riduzione media">−20–25% in più rispetto alla statina da sola, nel trial di pazienti con SCA recente citato dalla fonte <span class="pg">p. 3467</span></td>
-        <td data-col="Dose">dose: <span class="dv">DA VERIFICARE</span></td>
-        <td data-col="Rene">ezetimibe — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Dose">10 mg/die · fegato: Child-Pugh 7 o più non raccomandato <span class="pg">scheda tecnica, 4.2</span></td>
+        <td data-col="Rene">ezetimibe: nessun aggiustamento <span class="pg">scheda tecnica, 4.2</span></td>
       </tr>
       <tr id="rPcsk9">
         <td class="nome" data-col="Gradino">3 · + inibitore di PCSK9 <span class="st" id="sPcsk9"></span></td>
         <td data-col="Quando">obiettivo mancato con statina alla dose massima tollerata + ezetimibe</td>
         <td data-col="Classe"><span class="cor c1">I</span> <span class="cor c1">A</span> <span class="pg">p. 3467</span></td>
         <td data-col="Riduzione media">−60% in aggiunta alla statina <span class="pg">p. 3467</span></td>
-        <td data-col="Dose">alirocumab o evolocumab, sottocute ogni 2 o 4 settimane <span class="pg">p. 3467</span> · dose: <span class="dv">DA VERIFICARE</span></td>
-        <td data-col="Rene">alirocumab, evolocumab — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Dose">alirocumab o evolocumab, sottocute ogni 2 o 4 settimane <span class="pg">p. 3467</span> · evolocumab 140 mg ogni 2 settimane o 420 mg al mese; alirocumab 75 o 150 mg ogni 2 settimane o 300 mg ogni 4 settimane, al massimo 150 mg ogni 2 settimane <span class="pg">schede tecniche, 4.2</span></td>
+        <td data-col="Rene">evolocumab: nessun aggiustamento, anche con eGFR 15–29 e in emodialisi · alirocumab: lieve o moderata nessun aggiustamento; severa (eGFR &lt; 30) «dati limitati» (4.2), «deve essere usato con cautela» (4.4), la dose resta; dialisi: la scheda non ne parla, decide lo specialista <span class="pg">schede tecniche, 4.2, 4.4 e 5.2</span></td>
       </tr>
       <tr id="rBemp">
         <td class="nome" data-col="Gradino">3 · oppure + acido bempedoico <span class="st" id="sBemp"></span></td>
         <td data-col="Quando">obiettivo mancato con statina alla dose massima tollerata + ezetimibe</td>
         <td data-col="Classe"><span class="cor c2a">IIa</span> <span class="cor c2a">C</span> <span class="pg">p. 3467</span></td>
-        <td data-col="Riduzione media">la fonte non dà l'effetto in aggiunta a statina + ezetimibe (da solo ≈ −18%, con ezetimibe ≈ −38%) <span class="pg">p. 3467</span></td>
-        <td data-col="Dose">per bocca <span class="pg">p. 3467</span> · dose: <span class="dv">DA VERIFICARE</span></td>
-        <td data-col="Rene">acido bempedoico — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Riduzione media">la fonte non dà l'effetto in aggiunta a statina + ezetimibe (da solo ≈ −18%, con ezetimibe ≈ −38%) <span class="pg">p. 3467</span><span class="fu">Focused Update 2025: ≈ −23% da solo, ≈ −18% sopra la statina, ≈ −38% in combinazione fissa con ezetimibe <span class="pg">p. 4367</span></span></td>
+        <td data-col="Dose">per bocca <span class="pg">p. 3467</span> · 180 mg/die, la sola dose; con la simvastatina non oltre 20 mg/die (40 mg nell'ipercolesterolemia severa ad alto rischio), oltre 40 mg controindicata; controindicato in gravidanza <span class="pg">scheda tecnica, 4.2, 4.3 e 4.6</span></td>
+        <td data-col="Rene">acido bempedoico: lieve o moderata nessun aggiustamento · eGFR &lt; 30 e malattia terminale in dialisi: «dati limitati», più attenzione alle reazioni avverse, la dose resta 180 mg <span class="pg">scheda tecnica, 4.2 e 4.4</span></td>
       </tr>
       <tr class="grp"><td colspan="6" data-col="">Via dello statino-intollerante</td></tr>
       <tr id="rEzeI">
@@ -429,18 +430,19 @@ html.js.motore-ko #nomotore{display:block}
         <td data-col="Quando">intolleranza a ogni regime di statina</td>
         <td data-col="Classe">nessuna classe: lo dice il testo del § 4.3.2 <span class="pg">p. 3467</span></td>
         <td data-col="Riduzione media">la fonte non dà l'effetto dell'ezetimibe da solo</td>
-        <td data-col="Dose">dose: <span class="dv">DA VERIFICARE</span></td>
-        <td data-col="Rene">ezetimibe — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Dose">10 mg/die · fegato: Child-Pugh 7 o più non raccomandato <span class="pg">scheda tecnica, 4.2</span></td>
+        <td data-col="Rene">ezetimibe: nessun aggiustamento <span class="pg">scheda tecnica, 4.2</span></td>
       </tr>
       <tr id="rBempI">
         <td class="nome" data-col="Gradino">B · + acido bempedoico <span class="st" id="sBempI"></span></td>
         <td data-col="Quando">statino-intollerante non a obiettivo con ezetimibe</td>
         <td data-col="Classe"><span class="cor c1">I</span> <span class="cor c1">B</span> <span class="pg">p. 3467</span></td>
         <td data-col="Riduzione media">≈ −38% con ezetimibe, dal basale <span class="pg">p. 3467</span></td>
-        <td data-col="Dose">per bocca <span class="pg">p. 3467</span> · dose: <span class="dv">DA VERIFICARE</span></td>
-        <td data-col="Rene">acido bempedoico — rene: la fonte non lo indica — <span class="dv">DA VERIFICARE</span></td>
+        <td data-col="Dose">per bocca <span class="pg">p. 3467</span> · 180 mg/die, la sola dose; con la simvastatina non oltre 20 mg/die (40 mg nell'ipercolesterolemia severa ad alto rischio), oltre 40 mg controindicata; controindicato in gravidanza <span class="pg">scheda tecnica, 4.2, 4.3 e 4.6</span></td>
+        <td data-col="Rene">acido bempedoico: lieve o moderata nessun aggiustamento · eGFR &lt; 30 e malattia terminale in dialisi: «dati limitati», più attenzione alle reazioni avverse, la dose resta 180 mg <span class="pg">scheda tecnica, 4.2 e 4.4</span></td>
       </tr>
       <tr class="nota-riga"><td colspan="6" data-col=""><b>Come si legge:</b> si sale di un gradino ogni volta che una delle due condizioni manca. Dopo un evento aterotrombotico ricorrente in statina alla dose massima tollerata l'obiettivo può scendere sotto <b>1,0 mmol/L (40 mg/dL)</b> <span class="cor c2b">IIb</span> <span class="cor c2b">B</span> <span class="pg">p. 3467</span>.</td></tr>
+      <tr class="nota-riga"><td colspan="6" data-col=""><b>Accanto, il Focused Update ESC/EAS 2025 sulle dislipidemie</b> (non cambia la scala di questo tool, che resta della ESC 2024): per chi non può prendere la statina raccomanda le non-statine con beneficio dimostrato, da sole o insieme, <span class="cor c1">I</span> <span class="cor c1">A</span>, e l'acido bempedoico <span class="cor c1">I</span> <span class="cor c1">B</span> <span class="pg">p. 4369</span>: si scelgono su quanto LDL-C manca, sulla preferenza del paziente, sulla disponibilità e sul costo, senza un ordine fisso fra ezetimibe e acido bempedoico; la ESC 2024 mette prima l'ezetimibe.</td></tr>
     </tbody>
   </table>
   </div>
@@ -451,8 +453,8 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card"><ul class="limiti" id="limiti"></ul></div>
 
 <div class="foot">
-  <strong>Fonte.</strong> Vrints C, Andreotti F, Koskinas KC, Rossello X, et al. <em>2024 ESC Guidelines for the management of chronic coronary syndromes.</em> Eur Heart J 2024;45:3415–3537 — Recommendation Table 18 e § 4.3.2 «Lipid-lowering drugs» (p. 3467), Tab. 7 (p. 3455). Testo riformulato, nessun passo della fonte riprodotto.<br>
-  <strong>Strumento personale di studio e consultazione.</strong> Non è un dispositivo medico validato e non sostituisce il giudizio clinico né la scheda tecnica. Ogni numero mostrato viene dalla linea guida, con la pagina accanto; dove la linea guida non dice — le dosi oltre la soglia dell'alta intensità, il rene — lo strumento lo dichiara <strong>DA VERIFICARE</strong> e non inventa.
+  <strong>Fonte.</strong> Vrints C, Andreotti F, Koskinas KC, Rossello X, et al. <em>2024 ESC Guidelines for the management of chronic coronary syndromes.</em> Eur Heart J 2024;45:3415–3537 — Recommendation Table 18 e § 4.3.2 «Lipid-lowering drugs» (p. 3467), Tab. 7 (p. 3455). Accanto: Mach F, Koskinas KC, Roeters van Lennep JE, et al. <em>2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias.</em> Eur Heart J 2025;46:4359–4378 (pp. 4367, 4369). Dosi e rene dalle schede tecniche: atorvastatina (AIFA, 23/02/2023), rosuvastatina (AIFA, 10/09/2026), ezetimibe (AIFA, 25/02/2026), alirocumab (EMA, 10/10/2025), evolocumab (EMA, 17/08/2026), acido bempedoico (EMA, 23/02/2026), inclisiran (EMA, 16/07/2026). Testo riformulato, nessun passo della fonte riprodotto.<br>
+  <strong>Strumento personale di studio e consultazione.</strong> Non è un dispositivo medico validato e non sostituisce il giudizio clinico né la scheda tecnica. La scala e le riduzioni medie vengono dalla linea guida, con la pagina accanto; dove la linea guida non dice — le dosi oltre la soglia dell'alta intensità, il rene — i numeri vengono dalle schede tecniche, con la sezione accanto; ciò che nemmeno la scheda dice lo decide lo specialista.
 </div>
 
 </div>
@@ -496,25 +498,34 @@ html.js.motore-ko #nomotore{display:block}
     inclisiran:50   /* ≈ −50% con o senza statina — fuori dalla Rec. Table 18, citato solo nei limiti */
   };
 
-  var RENE = "rene: la fonte non lo indica — <span class='dv'>DA VERIFICARE</span>";
-  var DV = "<span class='dv'>DA VERIFICARE</span>";
+  /* Dosi e rene: la fonte non li da' (oltre la soglia dell'alta intensita'):
+     vengono dalle schede tecniche, sezione accanto, con le parole del
+     prontuario del capitolo 16 (SCELTE-MEDICO 4, 22/11/2026). */
+  var ST_DOSE_MAX = 'dose massima: atorvastatina 80 mg/die, rosuvastatina 40 mg/die <span class="pg">schede tecniche, 4.2</span>';
+  var ST_RENE = 'atorvastatina: nessun aggiustamento · rosuvastatina: ClCr &lt; 60 mL/min inizio 5 mg e 40 mg controindicata; ClCr &lt; 30 controindicata a ogni dose <span class="pg">schede tecniche, 4.2 e 4.3</span>';
+  var EZE_DOSE = '10 mg/die · fegato: Child-Pugh 7 o più non raccomandato <span class="pg">scheda tecnica, 4.2</span>';
+  var EZE_RENE = 'ezetimibe: nessun aggiustamento <span class="pg">scheda tecnica, 4.2</span>';
+  var PC_DOSE = 'evolocumab 140 mg ogni 2 settimane o 420 mg al mese; alirocumab 75 o 150 mg ogni 2 settimane o 300 mg ogni 4 settimane, al massimo 150 mg ogni 2 settimane <span class="pg">schede tecniche, 4.2</span>';
+  var PC_RENE = 'evolocumab: nessun aggiustamento, anche con eGFR 15–29 e in emodialisi · alirocumab: lieve o moderata nessun aggiustamento; severa (eGFR &lt; 30) «dati limitati» (4.2), «deve essere usato con cautela» (4.4), la dose resta; dialisi: la scheda non ne parla, decide lo specialista <span class="pg">schede tecniche, 4.2, 4.4 e 5.2</span>';
+  var BE_DOSE = '180 mg/die, la sola dose; con la simvastatina non oltre 20 mg/die (40 mg nell\'ipercolesterolemia severa ad alto rischio), oltre 40 mg controindicata; controindicato in gravidanza <span class="pg">scheda tecnica, 4.2, 4.3 e 4.6</span>';
+  var BE_RENE = 'acido bempedoico: lieve o moderata nessun aggiustamento · eGFR &lt; 30 e malattia terminale in dialisi: «dati limitati», più attenzione alle reazioni avverse, la dose resta 180 mg <span class="pg">scheda tecnica, 4.2 e 4.4</span>';
   var GRADINI = {
     statina:    { riga:"rStatina", cor:"I", loe:"A", pag:"Rec. Table 18, p. 3467",
-                  dose:"alta intensità = atorvastatina ≥40 mg/die o rosuvastatina ≥20 mg/die <span class='pg'>p. 3467</span> · dose massima: " + DV,
-                  rene:"atorvastatina, rosuvastatina — " + RENE },
+                  dose:"alta intensità = atorvastatina ≥40 mg/die o rosuvastatina ≥20 mg/die <span class='pg'>p. 3467</span> · " + ST_DOSE_MAX,
+                  rene:ST_RENE },
     ezetimibe:  { riga:"rEze", cor:"I", loe:"B", pag:"Rec. Table 18, p. 3467",
-                  dose:"ezetimibe — dose: " + DV, rene:"ezetimibe — " + RENE },
+                  dose:"ezetimibe " + EZE_DOSE, rene:EZE_RENE },
     pcsk9:      { riga:"rPcsk9", cor:"I", loe:"A", pag:"Rec. Table 18, p. 3467",
-                  dose:"alirocumab o evolocumab, sottocute ogni 2 o 4 settimane <span class='pg'>p. 3467</span> — dose: " + DV,
-                  rene:"alirocumab, evolocumab — " + RENE },
+                  dose:"alirocumab o evolocumab, sottocute ogni 2 o 4 settimane <span class='pg'>p. 3467</span> — " + PC_DOSE,
+                  rene:PC_RENE },
     bemp:       { riga:"rBemp", cor:"IIa", loe:"C", pag:"Rec. Table 18, p. 3467",
-                  dose:"acido bempedoico, per bocca <span class='pg'>p. 3467</span> — dose: " + DV,
-                  rene:"acido bempedoico — " + RENE },
+                  dose:"acido bempedoico, per bocca <span class='pg'>p. 3467</span> — " + BE_DOSE,
+                  rene:BE_RENE },
     ezeIntoll:  { riga:"rEzeI", cor:null, loe:null, pag:"testo del § 4.3.2, p. 3467 — la Rec. Table 18 non gli dà una classe",
-                  dose:"ezetimibe — dose: " + DV, rene:"ezetimibe — " + RENE },
+                  dose:"ezetimibe " + EZE_DOSE, rene:EZE_RENE },
     bempIntoll: { riga:"rBempI", cor:"I", loe:"B", pag:"Rec. Table 18, p. 3467",
-                  dose:"acido bempedoico, per bocca <span class='pg'>p. 3467</span> — dose: " + DV,
-                  rene:"acido bempedoico — " + RENE }
+                  dose:"acido bempedoico, per bocca <span class='pg'>p. 3467</span> — " + BE_DOSE,
+                  rene:BE_RENE }
   };
 
   /* ═══ FUNZIONI PURE ═══════════════════════════════════════════════════ */
@@ -850,14 +861,15 @@ html.js.motore-ko #nomotore{display:block}
     var lim = [];
     lim.push("Le riduzioni attese sono <b>medie di popolazione</b>, con variabilità fra paziente e paziente" + pgs("p. 3467") + ": il valore vero si misura. Il tool stima solo dove la fonte dà una media per quel gradino.");
     lim.push("Il basale è l'LDL-C <b>senza terapia</b>. Un basale preso già in terapia fa sembrare più piccola la riduzione; senza basale la seconda condizione non si valuta.");
-    lim.push("<b>Gravidanza:</b> le statine non si danno se la gravidanza è programmata, durante la gravidanza e in allattamento" + pgs("p. 3467") + ". Il tool non lo chiede: controllalo tu.");
+    lim.push("<b>Gravidanza:</b> le statine non si danno se la gravidanza è programmata, durante la gravidanza e in allattamento" + pgs("p. 3467") + ". Dalle schede tecniche: acido bempedoico controindicato in gravidanza; ezetimibe da solo soltanto se davvero necessario, con una statina controindicato; alirocumab ed evolocumab solo se necessario" + pgs("schede tecniche, 4.6") + ". Il tool non lo chiede: controllalo tu.");
     lim.push("Le soglie si confrontano <b>nell'unità scelta</b>, come le scrive la fonte — 55 mg/dL o 1,4 mmol/L; 40 mg/dL o 1,0 mmol/L — e il tool <b>non converte</b> fra le due.");
-    lim.push("<b>Dosi e rene:</b> la fonte dà solo la soglia dell'alta intensità (atorvastatina ≥40, rosuvastatina ≥20 mg/die" + pgs("p. 3467") + "). Le altre dosi e ogni aggiustamento per la funzione renale sono " + DV + " sulla scheda tecnica.");
-    lim.push("La fonte descrive anche <b>inclisiran</b> (sottocute ogni 3–6 mesi, ≈ −50% con o senza statina" + pgs("p. 3467") + ") ma non lo mette nella Rec. Table 18: il tool non lo propone. Dose: " + DV + " · " + RENE + ".");
+    lim.push("<b>Dosi e rene:</b> la fonte dà solo la soglia dell'alta intensità (atorvastatina ≥40, rosuvastatina ≥20 mg/die" + pgs("p. 3467") + "). Dose massima, dosi degli altri farmaci e rene vengono dalle <b>schede tecniche</b>, con la sezione accanto.");
+    lim.push("<b>Rosuvastatina con il clopidogrel (esposizione × 2) o il ticagrelor (× 2,6):</b> inizio 5 mg; con il ticagrelor la scheda chiede di considerare, «quando possibile», medicinali alternativi e, se necessario, la temporanea interruzione della rosuvastatina" + pgs("scheda tecnica, 4.2 e 4.5") + "; al massimo 20 mg con il clopidogrel e 10 mg con il ticagrelor, lettura nostra dal principio della scheda (decisione del medico, 27/11/2026). Col ticagrelor quindi la rosuvastatina dell'alta intensità (≥20 mg) non si raggiunge; col clopidogrel il tetto coincide con la soglia, 20 mg.");
+    lim.push("La fonte descrive anche <b>inclisiran</b> (sottocute ogni 3–6 mesi, ≈ −50% con o senza statina" + pgs("p. 3467") + ") ma non lo mette nella Rec. Table 18: il tool non lo propone. Dose: 284 mg sottocute all'inizio, a 3 mesi, poi ogni 6 mesi, da un operatore sanitario · rene: nessun adattamento; nella severa esperienza limitata, «deve essere usato con cautela» (4.2); emodialisi non studiata, nessuna seduta per almeno 72 ore dopo la dose (4.4)" + pgs("scheda tecnica, 4.2 e 4.4") + ".");
     if (s.evento) lim.push("<b>Evento ricorrente:</b> la tabella non pone un limite di tempo e precisa che non serve sia dello stesso tipo del primo; il testo parla di un secondo evento vascolare entro 2 anni" + pgs("p. 3467") + ". Il tool non controlla i 2 anni.");
     if (s.intol) lim.push("<b>Intolleranza:</b> la fonte non la definisce. Qui vale come «nessuna statina tollerata» se non ne prende, e come «dose in corso = dose massima tollerata» se ne prende una.");
     if (U && (va.fuori || vb.fuori)) lim.push("Un valore fuori dal campo accettato (" + nf(DOMINIO[s.unita][0]) + "–" + nf(DOMINIO[s.unita][1]) + " " + U.u + ") non viene giudicato: è un controllo sull'unità, non una soglia clinica, e non viene dalla fonte.");
-    lim.push("Il tool non conosce interazioni, comorbidità, costi e rimborsabilità, e non sostituisce la scheda tecnica.");
+    lim.push("Il tool non conosce le altre interazioni, le comorbidità, i costi e la rimborsabilità, e non sostituisce la scheda tecnica.");
     el("limiti").innerHTML = "<li>" + lim.join("</li><li>") + "</li>";
 
     /* barra */
